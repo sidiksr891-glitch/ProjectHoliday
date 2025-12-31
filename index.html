@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dik Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Menu</h1>
+  <p>Nikmat, Hemat, Bersahabat</p>
+</header>
+
+<div class="menu-container">
+
+  <div class="card">
+    <img src="risolmayo.jpg">
+    <h3>Risol Mayo</h3>
+    <p class="price">Rp 3.000</p>
+    <select id="level1">
+      <option>Asin</option>
+      <option>Manis</option>
+    </select>
+    <button onclick="tambahKeranjang('Risol Mayo',3000,document.getElementById('level1').value)">
+      Tambah
+    </button>
+  </div>
+
+  <div class="card">
+    <img src="risolsayur.jpg">
+    <h3>Risol Sayur</h3>
+    <p class="price">Rp 3.000</p>
+    <select id="level2">
+      <option>Pedas</option>
+      <option>Non Pedas</option>
+    </select>
+    <button onclick="tambahKeranjang('Risol Sayur',3000,document.getElementById('level2').value)">
+      Tambah
+    </button>
+  </div>
+
+</div>
+
+<a href="keranjang.html" class="link-cart">🛒 Lihat Pesanan</a>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
